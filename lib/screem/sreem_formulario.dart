@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
-import '../registro/registro_controller.dart';
+//import '../registro/registro_controller.dart';
 import '../registro/usuario_model.dart';
+import '../controllers/registro_controller.dart';
+
 
 class ScreenFormulario extends StatefulWidget {
   const ScreenFormulario({super.key});
